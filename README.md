@@ -94,9 +94,8 @@ This is a prototype and a starter codebase. It is not deployed as a live product
 
 Next steps, in order:
 
-1. Add the missing `.env.example` file so step 5 of the setup works as written.
-2. Add screenshots of the landing page, venue list and venue page to this README.
-3. Deploy a public demo and link it here once it is verified working.
+1. Add screenshots of the landing page, venue list and venue page to this README.
+2. Deploy a public demo and link it here once it is verified working.
 
 ## Limits
 
