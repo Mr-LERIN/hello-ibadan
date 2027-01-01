@@ -1,6 +1,18 @@
+# Dependencies and build output
 node_modules/
 .next/
+out/
+coverage/
+
+# Environment files: real values never go in the repository.
+# .env.example carries placeholder names only and stays tracked.
 .env.local
 .env*
 !.env.example
+
+# Hosting and tooling state
+.vercel/
+
+# Logs and system files
+*.log
 .DS_Store
